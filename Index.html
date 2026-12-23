@@ -1,1 +1,215 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="Northside Digital Solutions provides professional website design, branding, SEO and AI automation to help businesses grow online.">
+<title>Northside Digital Solutions | We Build. We Brand. We Grow.</title>
+<style>
+:root {
+  --navy:#101827;
+  --navy2:#172438;
+  --lime:#b7e34a;
+  --white:#ffffff;
+  --muted:#aab5c4;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:var(--navy);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #29374b}
+nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:21px;font-weight:900;letter-spacing:1px}
+.logo span{color:var(--lime)}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#cbd5e1}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:14px}
+.navlinks a:hover{color:var(--lime)}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--lime);color:var(--navy)}
+.btn-primary:hover{background:#d0f17d;transform:translateY(-2px)}
+.btn-outline{border:1px solid #526176;color:white}
+.menu{display:none;background:none;color:white;border:0;font-size:28px}
+.hero{background:linear-gradient(120deg,#101827,#1d3046);color:white;padding:105px 0 110px;overflow:hidden;position:relative}
+.hero:after{content:"N";position:absolute;right:4%;top:-100px;font-size:480px;font-weight:900;color:#ffffff08;pointer-events:none}
+.hero-content{max-width:740px;position:relative;z-index:1}
+.eyebrow{color:var(--lime);font-size:13px;font-weight:bold;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.08;letter-spacing:-2px;margin-bottom:24px}
+h1 span,.lime{color:var(--lime)}
+.hero p{font-size:18px;color:#c5cfdb;max-width:620px;margin-bottom:32px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:13px}
+.trust{display:flex;flex-wrap:wrap;gap:25px;margin-top:45px;color:#c5cfdb;font-size:13px}
+.trust strong{color:var(--lime);margin-right:6px}
+section{padding:85px 0}
+.section-label{color:#6c9623;text-transform:uppercase;font-size:12px;letter-spacing:3px;font-weight:bold;margin-bottom:12px}
+.section-title{font-size:clamp(30px,4vw,43px);line-height:1.2;margin-bottom:16px}
+.section-intro{color:#647084;max-width:650px;margin-bottom:42px}
+.services{background:#f5f7fa}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:30px;border:1px solid #e6eaf0;border-radius:12px;transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #10182712}
+.card-icon{width:48px;height:48px;background:#eff8dc;border-radius:10px;display:grid;place-items:center;font-size:24px;margin-bottom:20px}
+.card h3{font-size:19px;margin-bottom:10px}
+.card p{font-size:14px;color:#667085}
+.card a{display:inline-block;margin-top:17px;font-size:13px;font-weight:bold;color:#628c19}
+.about{background:white}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-panel{background:var(--navy);color:white;padding:40px;border-radius:14px}
+.about-panel h3{font-size:26px;margin-bottom:15px}
+.about-panel p{color:#c5cfdb}
+.feature{display:flex;gap:13px;margin-top:22px}
+.feature-icon{color:var(--lime);font-size:22px}
+.feature strong{display:block}
+.feature small{color:#aab5c4}
+.process{background:#f5f7fa}
+.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:white;padding:27px;border-radius:10px}
+.number{color:#78a52a;font-size:30px;font-weight:900}
+.step h3{margin:7px 0}
+.step p{color:#667085;font-size:14px}
+.portfolio{background:white}
+.project{background:var(--navy);color:white;border-radius:12px;overflow:hidden}
+.project-image{height:175px;background:linear-gradient(135deg,#182c40,#4a6b38);display:grid;place-items:center;color:var(--lime);font-size:40px;font-weight:900}
+.project-body{padding:22px}
+.project-body p{font-size:13px;color:#c5cfdb;margin-top:7px}
+.cta{background:var(--navy);color:white;text-align:center}
+.cta p{color:#bdc8d5;max-width:580px;margin:15px auto 28px}
+footer{background:#0a111c;color:#aab5c4;padding:35px 0}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer strong{color:white}
+footer a:hover{color:var(--lime)}
+@media(max-width:760px){
+ .navlinks{display:none;position:absolute;top:77px;left:0;right:0;background:var(--navy);padding:25px;flex-direction:column;align-items:flex-start}
+ .navlinks.open{display:flex}
+ .menu{display:block}
+ .nav-cta{display:none}
+ .hero{padding:75px 0}
+ .grid,.process-grid{grid-template-columns:1fr}
+ .about-grid{grid-template-columns:1fr;gap:30px}
+ section{padding:65px 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container">
+  <nav>
+   <a class="logo" href="#home">NORTHSIDE<span>.</span><small>DIGITAL SOLUTIONS</small></a>
+   <button class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')" aria-label="Toggle navigation">☰</button>
+   <div class="navlinks">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Our Work</a>
+    <a href="#contact">Contact</a>
+   </div>
+   <a class="btn btn-primary nav-cta" href="#contact">Get Started →</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Your Digital Growth Partner</div>
+   <h1>Your Business Deserves a <span>Better Digital Presence.</span></h1>
+   <p>We create professional websites, distinctive branding and intelligent digital solutions that help businesses stand out, attract customers and grow.</p>
+   <div class="hero-buttons">
+    <a class="btn btn-primary" href="#contact">Request a Free Website Preview →</a>
+    <a class="btn btn-outline" href="#services">Explore Our Services</a>
+   </div>
+   <div class="trust">
+    <span><strong>✓</strong> Professional design</span>
+    <span><strong>✓</strong> Mobile-friendly websites</span>
+    <span><strong>✓</strong> Solutions built around your business</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-label">What We Do</div>
+  <h2 class="section-title">Everything Your Business Needs to Grow Online.</h2>
+  <p class="section-intro">From your first website to a complete digital transformation, we help bring your business to life online.</p>
+  <div class="grid">
+   <article class="card"><div class="card-icon">🌐</div><h3>Website Design & Development</h3><p>Modern, mobile-friendly websites designed to showcase your business, build trust and encourage enquiries.</p></article>
+   <article class="card"><div class="card-icon">🎨</div><h3>Logo Design & Branding</h3><p>Distinctive visual identities, professional logos and consistent branding that make your business memorable.</p></article>
+   <article class="card"><div class="card-icon">📍</div><h3>SEO & Google Optimisation</h3><p>Improve your online visibility with local SEO and carefully optimised Google Business Profiles.</p></article>
+   <article class="card"><div class="card-icon">📱</div><h3>Social Media Design</h3><p>Branded graphics, promotional content and social media support to strengthen your online presence.</p></article>
+   <article class="card"><div class="card-icon">🤖</div><h3>AI & Business Automation</h3><p>Smarter digital workflows designed to reduce repetitive tasks and make everyday business operations easier.</p></article>
+   <article class="card"><div class="card-icon">📈</div><h3>Digital Growth Solutions</h3><p>Practical digital improvements that help businesses create a stronger online customer journey.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="container about-grid">
+  <div>
+   <div class="section-label">About Northside</div>
+   <h2 class="section-title">Digital Solutions Built Around Your Business.</h2>
+   <p class="section-intro">We believe every business deserves a professional online presence. Our goal is to make quality digital services accessible, straightforward and focused on your business objectives.</p>
+   <a href="#contact" class="btn btn-primary">Let's Talk About Your Project →</a>
+  </div>
+  <div class="about-panel">
+   <h3>We Build. <span class="lime">We Brand.</span> We Grow.</h3>
+   <p>Whether you're starting from scratch or looking to improve what you already have, we help turn your ideas into practical digital solutions.</p>
+   <div class="feature"><div class="feature-icon">✓</div><div><strong>Designed for your business</strong><small>Solutions shaped around your goals.</small></div></div>
+   <div class="feature"><div class="feature-icon">✓</div><div><strong>Professional presentation</strong><small>Build trust with a stronger brand.</small></div></div>
+   <div class="feature"><div class="feature-icon">✓</div><div><strong>Focused on growth</strong><small>Make it easier for customers to find and contact you.</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="process">
+ <div class="container">
+  <div class="section-label">How We Work</div>
+  <h2 class="section-title">A Simple Process. A Better Online Presence.</h2>
+  <p class="section-intro">We keep projects straightforward, from the first conversation to the finished result.</p>
+  <div class="process-grid">
+   <article class="step"><div class="number">01</div><h3>Tell Us Your Goals</h3><p>We learn about your business, your customers and what you want to achieve.</p></article>
+   <article class="step"><div class="number">02</div><h3>We Create Your Solution</h3><p>We design and develop a solution that fits your business and requirements.</p></article>
+   <article class="step"><div class="number">03</div><h3>Launch & Grow</h3><p>We deliver your project and help you take the next step online.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+ <div class="container">
+  <div class="section-label">Our Work</div>
+  <h2 class="section-title">Ideas Turned Into Digital Experiences.</h2>
+  <p class="section-intro">Explore our design direction and example projects. Demonstration concepts are clearly identified as concepts.</p>
+  <div class="grid">
+   <article class="project"><div class="project-image">WEB DESIGN</div><div class="project-body"><h3>Business Website Concept</h3><p>A demonstration website concept for a local service business.</p></div></article>
+   <article class="project"><div class="project-image">BRANDING</div><div class="project-body"><h3>Business Identity Concept</h3><p>A demonstration visual identity for a growing business.</p></div></article>
+   <article class="project"><div class="project-image">DIGITAL</div><div class="project-body"><h3>Online Presence Concept</h3><p>A demonstration of how a business can present itself online.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="container">
+  <div class="section-label">Let's Work Together</div>
+  <h2 class="section-title">Ready to Build a Better Digital Presence?</h2>
+  <p>Tell us about your business and what you're looking to achieve. Get in touch to discuss your project and request a free website preview.</p>
+  <a class="btn btn-primary" href="mailto:YOUR_EMAIL_HERE?subject=Northside%20Digital%20Solutions%20Enquiry">Email Us About Your Project →</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-inner">
+  <div><strong>NORTHSIDE DIGITAL SOLUTIONS</strong><br><small>We Build. We Brand. We Grow.</small></div>
+  <div>© <span id="year"></span> Northside Digital Solutions. All rights reserved.</div>
+ </div>
+</footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('.navlinks a').forEach(link=>link.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
+
